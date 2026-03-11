@@ -15,7 +15,7 @@ with st.expander("App Description"):
     st.write("""
     This app allows you to generate QR Codes for any url or any text string you want to encode.  QR Codes are generated using the [qrcode](https://pypi.org/project/qrcode/) python package.
     
-    POC: Your Name, first.last@nps.edu
+    POC: Ian Moss, ian.moss@nps.edu
     """)
 
 #Add text input
@@ -39,6 +39,6 @@ if text:
     img.save(buf, format="JPEG")
     byte_im = buf.getvalue()
 
-#create button:
-st.download_button("Download!", byte_im, file_name=None, mime=None, key=None, help=None, on_click="rerun", args=None, kwargs=None, *, type="secondary", icon=None, icon_position="left", disabled=False, use_container_width=None, width="content", shortcut=None)
+    #create button:
+    st.download_button("Download!", byte_im, file_name="qrcode.jpg", mime="image/jpeg")
 
